@@ -1,0 +1,8 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "app/api"
+
+[functions."cleanup"]
+  schedule = "0 0 1,15 * *"
+
